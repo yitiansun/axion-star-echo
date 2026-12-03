@@ -1,0 +1,31 @@
+[project]
+name = "axion-star-echo"
+version = "1.0.0"
+description = "Axion star echo"
+requires-python = ">=3.12"
+dependencies = [
+    "astropy",
+    "jax",
+    "matplotlib",
+    "numpy",
+    "scipy",
+    "tqdm",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+cuda12 = ["jax[cuda12]"]
+cuda13 = ["jax[cuda13]"]
+
+[tool.uv]
+conflicts = [[{ group = "cuda12" }, { group = "cuda13" }]]
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "ase"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
