@@ -1,12 +1,12 @@
 # Axion star echo
 
-[![arXiv](https://img.shields.io/badge/arXiv-2612.XXXXX%20-green.svg)](https://arxiv.org/abs/2612.XXXXX)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.06397%20-green.svg)](https://arxiv.org/abs/2612.06397)
 
 <p align="center">
   <img src="assets/animation.gif" alt="Axion star echo animation">
 </p>
 
-Code and data for [Radio echoes of axion stars](https://arxiv.org/abs/2611.XXXXX).
+Code and data for [Radio echoes of axion stars](https://arxiv.org/abs/2612.06397).
 
 To regenerate data and plots (requires [uv](https://docs.astral.sh/uv/)), in project folder:
 ```bash
@@ -24,7 +24,7 @@ If you used this code in your work, please cite:
 @article{sun2026radio,
     title = "{Radio echoes of axion stars}",
     author = "Sun, Yitian and Xiao, Huangyu and Chang, Jae Hyeok and Schutz, Katelin",
-    eprint = "2612.XXXXX",
+    eprint = "2612.06397",
     archivePrefix = "arXiv",
     primaryClass = "hep-ph",
     month = "12",
